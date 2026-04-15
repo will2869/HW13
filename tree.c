@@ -67,7 +67,7 @@ Tree * buildTree(int * inArray, int * postArray, int size)
 	int inIdx = size - 1;
 	stack[topIdx] = root;
 
-	for (int postIdx = size - 2; postIdx >= 0; postIdx==) {
+	for (int postIdx = size - 2; postIdx >= 0; postIdx--) {
 
 		TreeNode* node = stack[topIdx];
 		
